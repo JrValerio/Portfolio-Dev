@@ -1,0 +1,76 @@
+/* Design tokens: primitives -> semantic. Components consume semantic only. */
+:root {
+  color-scheme: dark;
+
+  /* Primitives */
+  --slate-950: #0b1120;
+  --slate-900: #0f172a;
+  --slate-850: #1b2336;
+  --slate-800: #1e293b;
+  --slate-700: #334155;
+  --slate-600: #475569;
+  --slate-400: #94a3b8;
+  --slate-200: #e2e8f0;
+  --slate-50: #f8fafc;
+  --green-500: #22c55e;
+  --green-400: #4ade80;
+
+  /* Semantic colors */
+  --color-bg: var(--slate-900);
+  --color-bg-alt: var(--slate-950);
+  --color-surface: var(--slate-850);
+  --color-surface-hover: var(--slate-800);
+  --color-border: var(--slate-700);
+  --color-border-strong: var(--slate-600);
+  --color-fg: var(--slate-50);
+  --color-fg-muted: var(--slate-400);
+  --color-fg-soft: var(--slate-200);
+  --color-accent: var(--green-500);
+  --color-accent-hover: var(--green-400);
+  --color-on-accent: var(--slate-900);
+  --color-focus: var(--green-400);
+
+  /* Typography */
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: clamp(1.75rem, 1.4rem + 1.5vw, 2.5rem);
+  --text-display: clamp(2.5rem, 1.8rem + 3.5vw, 4.5rem);
+
+  --leading-tight: 1.1;
+  --leading-snug: 1.3;
+  --leading-normal: 1.6;
+
+  /* Spacing (spacious scale) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-24: 6rem;
+
+  /* Shape & elevation */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-full: 999px;
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px -12px rgb(0 0 0 / 0.5);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 150ms;
+  --duration-base: 220ms;
+  --duration-slow: 500ms;
+
+  /* Layout */
+  --container: 72rem;
+  --header-height: 4rem;
+}

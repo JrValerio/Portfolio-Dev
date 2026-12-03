@@ -1,267 +1,251 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
   <head>
-    <link rel="icon" href="assets/icons/code.svg" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Amaro Junior · Desenvolvedor Fullstack</title>
+    <meta
+      name="description"
+      content="Portfólio de Amaro Junior, desenvolvedor fullstack. Websites, aplicativos, APIs e DevOps."
+    />
+    <meta name="theme-color" content="#0f172a" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Amaro Junior · Desenvolvedor Fullstack" />
+    <meta
+      property="og:description"
+      content="Websites, aplicativos, APIs e DevOps. Veja os projetos em destaque."
+    />
+    <meta property="og:image" content="assets/img/profile.webp" />
+    <link rel="icon" href="assets/icons/code.svg" type="image/svg+xml" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio Desenvolvedor Fullstack</title>
-    <link rel="stylesheet" href="styles/index.css" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&family=Inconsolata:wght@200..900&family=Maven+Pro:wght@400..900&display=swap"
-      rel="stylesheet"
-    />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
     />
+    <link rel="stylesheet" href="styles/tokens.css" />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/components.css" />
+    <link rel="stylesheet" href="styles/sections.css" />
   </head>
   <body>
-    <header>
-      <div class="container">
-        <div class="profile-wrapper">
-          <div class="profile-pic">
-            <img src="assets/profile.jpg" alt="Foto de Perfil" />
-          </div>
-          <div id="code">
-            <img
-              class="code-tag"
-              src="assets/icons/code.svg"
-              alt="Icone Code"
-            />
-          </div>
-        </div>
-        <div class="intro-text">
-          <p>Hello World! Meu nome é <span>Amaro Junior</span> e sou</p>
-          <h1>Desenvolvedor Fullstack</h1>
-          <p id="about">
-            Transformo necessidades em aplicações reais, evolventes e
-            funcionais. Desenvolvo sistemas através da
-            <br class="mobile-hide" />
-            minha paixão pela tecnologia, contribuindo com soluções inovadoras e
-            eficazes para desafios complexos.
-          </p>
-        </div>
-        <nav class="social-icons">
-          <a
-            href="https://github.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="github-icon"
-          >
-            <img src="assets/icons/GitHub.svg" alt="GitHub" />
-            GitHub
-          </a>
-          <a
-            href="https://developer.mozilla.org/en-US/docs/Web/HTML"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="html-icon"
-          >
-            <img src="assets/icons/HTML.svg" alt="HTML" />
-            HTML
-          </a>
-          <a
-            href="https://developer.mozilla.org/en-US/docs/Web/CSS"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="css-icon"
-          >
-            <img src="assets/icons/CSS.svg" alt="CSS" />
-            CSS
-          </a>
-          <a
-            href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="js-icon"
-          >
-            <img src="assets/icons/JavaScript.svg" alt="JavaScript" />
-            JavaScript
-          </a>
-          <a
-            href="https://reactjs.org"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="react-icon"
-          >
-            <img src="assets/icons/React.svg" alt="React" />
-            React
-          </a>
-          <a
-            href="https://nodejs.org"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="node-icon"
-          >
-            <img src="assets/icons/Node.js.svg" alt="Node.js" />
-            Node.js
-          </a>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="#inicio" aria-label="Amaro Junior, voltar ao início">
+          <span class="brand__mark" aria-hidden="true">&lt;/&gt;</span>
+          <span class="brand__name">Amaro Junior</span>
+        </a>
+        <nav aria-label="Principal">
+          <ul class="nav-list">
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
         </nav>
-        <div class="scroll-indicator">
-          <i class="fas fa-chevron-down"></i>
-          <i class="fas fa-chevron-down second-arrow"></i>
-        </div>
       </div>
     </header>
-    <main>
-      <section id="projetos">
-        <div class="container">
-          <h2>Meu trabalho</h2>
-          <p>Veja os projetos em destaque</p>
-          <div id="projetos-grid">
-            <a
-              href="https://jrvalerio.github.io/travelgram/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="projeto-link"
-            >
-              <div class="projeto">
-                <img
-                  src="assets/images/Thumbnail_Project-01.png"
-                  alt="Imagem do projeto Travelgram"
-                />
-                <h3>Travelgram</h3>
-                <p>
-                  Rede social onde as pessoas mostram os registros de suas
-                  viagens pelo mundo.
-                </p>
-              </div>
-            </a>
-            <a
-              href="https://jrvalerio.github.io/newsportal/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="projeto-link"
-            >
-              <div class="projeto">
-                <img
-                  src="assets/images/Thumbnail_Project-02.png"
-                  alt="Imagem do projeto Tech News"
-                />
-                <h3>Tech News</h3>
-                <p>
-                  Homepage de um portal de notícias sobre a área de tecnologia.
-                </p>
-              </div>
-            </a>
-            <div class="projeto">
-              <img
-                src="assets/images/Thumbnail_Project-03.png"
-                alt="Imagem do projeto Página de Receita"
-              />
-              <h3>Página de Receita</h3>
-              <p>Página com o passo a passo de uma receita para cupcakes.</p>
+
+    <main id="conteudo">
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="container hero__inner">
+          <div class="hero__text">
+            <p class="eyebrow"><span aria-hidden="true">// </span>Olá, eu sou Amaro Junior</p>
+            <h1 id="hero-title" class="hero__title">
+              Desenvolvedor <span class="text-accent">Fullstack</span>
+            </h1>
+            <p class="hero__lead">
+              Transformo necessidades em aplicações reais, envolventes e
+              funcionais. Desenvolvo sistemas com paixão por tecnologia,
+              entregando soluções eficazes para desafios complexos.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#projetos">Ver projetos</a>
+              <a class="btn btn--ghost" href="#contato">Entrar em contato</a>
             </div>
-            <div class="projeto">
-              <img
-                src="assets/images/Thumbnail_Project-04.png"
-                alt="Imagem do projeto Zingen"
-              />
-              <h3>Zingen</h3>
-              <p>
-                Landing Page completa e responsiva de um aplicativo de Karaokê.
-              </p>
-            </div>
-            <div class="projeto">
-              <img
-                src="assets/images/Thumbnail_Project-05.png"
-                alt="Imagem do projeto Refund"
-              />
-              <h3>Refund</h3>
-              <p>Um sistema para pedido e acompanhamento de reembolso.</p>
-            </div>
-            <div class="projeto">
-              <img
-                src="assets/images/Thumbnail_Project-06.png"
-                alt="Imagem do projeto Página de Turismo"
-              />
-              <h3>Página de Turismo</h3>
-              <p>
-                Página com as principais informações para quem quer viajar para
-                Busan.
-              </p>
-            </div>
+
+            <h2 class="visually-hidden">Tecnologias</h2>
+            <ul class="stack-list" aria-label="Tecnologias que uso">
+              <li class="chip"><img src="assets/icons/HTML.svg" alt="" width="18" height="18" />HTML</li>
+              <li class="chip"><img src="assets/icons/CSS.svg" alt="" width="18" height="18" />CSS</li>
+              <li class="chip"><img src="assets/icons/JavaScript.svg" alt="" width="18" height="18" />JavaScript</li>
+              <li class="chip"><img src="assets/icons/React.svg" alt="" width="18" height="18" />React</li>
+              <li class="chip"><img src="assets/icons/Node.js.svg" alt="" width="18" height="18" />Node.js</li>
+              <li class="chip"><img src="assets/icons/GitHub.svg" alt="" width="18" height="18" />Git &amp; GitHub</li>
+            </ul>
           </div>
+
+          <figure class="hero__photo">
+            <img
+              src="assets/img/profile.webp"
+              alt="Foto de Amaro Junior"
+              width="480"
+              height="480"
+              fetchpriority="high"
+            />
+            <span class="hero__badge" aria-hidden="true">&lt;/&gt;</span>
+          </figure>
         </div>
       </section>
-      <section id="servicos">
+
+      <section class="section" id="projetos" aria-labelledby="projetos-title">
         <div class="container">
-          <h2>Meus serviços</h2>
-          <p>Como posso ajudar o seu negócio</p>
-          <div id="servicos-grid">
-            <div class="servico">
-              <img src="assets/icons/WebApp.svg" alt="" />
-              <h3>Websites e Aplicativos</h3>
-              <p>Desenvolvimento de interfaces</p>
-            </div>
-            <div class="servico">
-              <img src="assets/icons/API.svg" alt="" />
-              <h3>API e banco de dados</h3>
-              <p>Criação de serviços do sistema</p>
-            </div>
-            <div class="servico">
-              <img src="assets/icons/DevOps.svg" alt="" />
+          <header class="section__header">
+            <p class="eyebrow">01 / projetos</p>
+            <h2 id="projetos-title" class="section__title">Meu trabalho</h2>
+            <p class="section__lead">Projetos em destaque, do layout ao deploy.</p>
+          </header>
+
+          <ul class="project-grid">
+            <li>
+              <article class="project-card project-card--link">
+                <img src="assets/img/project-01.webp" alt="" width="556" height="284" loading="lazy" />
+                <div class="project-card__body">
+                  <h3 class="project-card__title">
+                    <a href="https://jrvalerio.github.io/travelgram/" target="_blank" rel="noopener noreferrer">
+                      Travelgram
+                      <span class="visually-hidden">(abre em nova aba)</span>
+                    </a>
+                  </h3>
+                  <p>Rede social onde as pessoas compartilham registros de suas viagens pelo mundo.</p>
+                  <span class="project-card__cta" aria-hidden="true">Ver projeto <i class="icon icon--arrow"></i></span>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="project-card project-card--link">
+                <img src="assets/img/project-02.webp" alt="" width="556" height="284" loading="lazy" />
+                <div class="project-card__body">
+                  <h3 class="project-card__title">
+                    <a href="https://jrvalerio.github.io/newsportal/" target="_blank" rel="noopener noreferrer">
+                      Tech News
+                      <span class="visually-hidden">(abre em nova aba)</span>
+                    </a>
+                  </h3>
+                  <p>Homepage de um portal de notícias sobre tecnologia, com layout moderno.</p>
+                  <span class="project-card__cta" aria-hidden="true">Ver projeto <i class="icon icon--arrow"></i></span>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="project-card">
+                <img src="assets/img/project-03.webp" alt="" width="556" height="284" loading="lazy" />
+                <div class="project-card__body">
+                  <h3 class="project-card__title">Página de Receita</h3>
+                  <p>Passo a passo de uma receita de cupcakes, com foco em leitura.</p>
+                  <span class="tag">Sem link público</span>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="project-card">
+                <img src="assets/img/project-04.webp" alt="" width="556" height="284" loading="lazy" />
+                <div class="project-card__body">
+                  <h3 class="project-card__title">Zingen</h3>
+                  <p>Landing page completa e responsiva de um aplicativo de karaokê.</p>
+                  <span class="tag">Sem link público</span>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="project-card">
+                <img src="assets/img/project-05.webp" alt="" width="556" height="284" loading="lazy" />
+                <div class="project-card__body">
+                  <h3 class="project-card__title">Refund</h3>
+                  <p>Sistema para pedido e acompanhamento de reembolsos.</p>
+                  <span class="tag">Sem link público</span>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="project-card">
+                <img src="assets/img/project-06.webp" alt="" width="556" height="284" loading="lazy" />
+                <div class="project-card__body">
+                  <h3 class="project-card__title">Página de Turismo</h3>
+                  <p>As principais informações para quem quer viajar para Busan.</p>
+                  <span class="tag">Sem link público</span>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="servicos" aria-labelledby="servicos-title">
+        <div class="container">
+          <header class="section__header">
+            <p class="eyebrow">02 / serviços</p>
+            <h2 id="servicos-title" class="section__title">Como posso ajudar o seu negócio</h2>
+          </header>
+
+          <ul class="service-grid">
+            <li class="service-card">
+              <i class="icon icon--lg icon--webapp" aria-hidden="true"></i>
+              <h3>Websites e aplicativos</h3>
+              <p>Interfaces responsivas, acessíveis e rápidas, do protótipo à produção.</p>
+            </li>
+            <li class="service-card">
+              <i class="icon icon--lg icon--api" aria-hidden="true"></i>
+              <h3>APIs e banco de dados</h3>
+              <p>Serviços de back-end, integrações e modelagem de dados.</p>
+            </li>
+            <li class="service-card">
+              <i class="icon icon--lg icon--devops" aria-hidden="true"></i>
               <h3>DevOps</h3>
-              <p>Gestão e infraestrutura da aplicação</p>
-            </div>
-          </div>
+              <p>Deploy, infraestrutura e automação para a aplicação rodar com segurança.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="contato" aria-labelledby="contato-title">
+        <div class="container contact">
+          <header class="section__header contact__header">
+            <p class="eyebrow">03 / contato</p>
+            <h2 id="contato-title" class="section__title">Gostou do meu trabalho?</h2>
+            <p class="section__lead">Entre em contato ou acompanhe as minhas redes sociais.</p>
+            <a class="btn btn--primary" href="mailto:amarovsjr81@gmail.com">
+              <i class="icon icon--mail" aria-hidden="true"></i>
+              Enviar e-mail
+            </a>
+          </header>
+
+          <ul class="contact-list">
+            <li>
+              <a class="contact-link" href="https://www.linkedin.com/in/jrvalerio/" target="_blank" rel="noopener noreferrer">
+                <i class="icon icon--linkedin" aria-hidden="true"></i>
+                <span>LinkedIn <span class="contact-link__handle">/in/jrvalerio</span></span>
+                <i class="icon icon--arrow contact-link__arrow" aria-hidden="true"></i>
+                <span class="visually-hidden">(abre em nova aba)</span>
+              </a>
+            </li>
+            <li>
+              <a class="contact-link" href="https://github.com/JrValerio" target="_blank" rel="noopener noreferrer">
+                <i class="icon icon--github" aria-hidden="true"></i>
+                <span>GitHub <span class="contact-link__handle">@JrValerio</span></span>
+                <i class="icon icon--arrow contact-link__arrow" aria-hidden="true"></i>
+                <span class="visually-hidden">(abre em nova aba)</span>
+              </a>
+            </li>
+            <li>
+              <a class="contact-link" href="https://www.instagram.com/jrvalerioo/" target="_blank" rel="noopener noreferrer">
+                <i class="icon icon--instagram" aria-hidden="true"></i>
+                <span>Instagram <span class="contact-link__handle">@jrvalerioo</span></span>
+                <i class="icon icon--arrow contact-link__arrow" aria-hidden="true"></i>
+                <span class="visually-hidden">(abre em nova aba)</span>
+              </a>
+            </li>
+          </ul>
         </div>
       </section>
     </main>
-    <footer id="contato">
-      <div class="container">
-        <div class="footer-text">
-          <h2>Contato</h2>
-          <span>Gostou do meu trabalho?</span>
-          <p>Entre em contato ou acompanhe as minhas redes sociais!</p>
-        </div>
-        <div class="contatos">
-          <a
-            href="https://www.linkedin.com/in/jrvalerio/"
-            target="_blank"
-            rel="noopener"
-            class="contato-link"
-          >
-            <img class="icon" src="assets/icons/linkedin-logo.svg" alt="" />
-            Linkedin
-            <div class="arrow-container">
-              <img src="assets/icons/arrow-up-right.svg" alt="" />
-            </div>
-          </a>
-          <a
-            href="https://www.instagram.com/jrvalerioo/"
-            target="_blank"
-            rel="noopener"
-            class="contato-link"
-          >
-            <img class="icon" src="assets/icons/instagram-logo.svg" alt="" />
-            Instagram
-            <div class="arrow-container">
-              <img src="assets/icons/arrow-up-right.svg" alt="" />
-            </div>
-          </a>
-          <a
-            href="https://github.com/JrValerio"
-            target="_blank"
-            rel="noopener"
-            class="contato-link"
-          >
-            <img class="icon" src="assets/icons/github-logo.svg" alt="" />
-            GitHub
-            <div class="arrow-container">
-              <img src="assets/icons/arrow-up-right.svg" alt="" />
-            </div>
-          </a>
-          <a href="mailto:amarovsjr81@gmail.com" class="contato-link">
-            <img class="icon" src="assets/icons/envelope-simple.svg" alt="" />
-            E-mail
-            <div class="arrow-container">
-              <img src="assets/icons/arrow-up-right.svg" alt="" />
-            </div>
-          </a>
-        </div>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <p>Amaro Junior · Desenvolvedor Fullstack</p>
+        <a href="#inicio">Voltar ao topo</a>
       </div>
     </footer>
   </body>

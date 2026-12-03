@@ -1,0 +1,249 @@
+/* ---------- Icons (monochrome SVGs tinted via currentColor) ---------- */
+.icon {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  background-color: currentColor;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+  mask: var(--icon) center / contain no-repeat;
+}
+
+.icon--lg {
+  width: 2rem;
+  height: 2rem;
+}
+
+.icon--arrow { --icon: url("../assets/icons/arrow-up-right.svg"); width: 1rem; height: 1rem; }
+.icon--mail { --icon: url("../assets/icons/envelope-simple.svg"); }
+.icon--github { --icon: url("../assets/icons/github-logo.svg"); }
+.icon--linkedin { --icon: url("../assets/icons/linkedin-logo.svg"); }
+.icon--instagram { --icon: url("../assets/icons/instagram-logo.svg"); }
+.icon--webapp { --icon: url("../assets/icons/WebApp.svg"); }
+.icon--api { --icon: url("../assets/icons/API.svg"); }
+.icon--devops { --icon: url("../assets/icons/DevOps.svg"); }
+
+/* ---------- Eyebrow ---------- */
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--color-accent);
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 2.75rem;
+  padding: var(--space-3) var(--space-6);
+  font-weight: 600;
+  font-size: var(--text-base);
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition:
+    background-color var(--duration-fast) var(--ease-out),
+    border-color var(--duration-fast) var(--ease-out),
+    color var(--duration-fast) var(--ease-out),
+    transform var(--duration-fast) var(--ease-out);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn--primary {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+
+.btn--primary:hover {
+  background: var(--color-accent-hover);
+}
+
+.btn--ghost {
+  border-color: var(--color-border-strong);
+  color: var(--color-fg);
+}
+
+.btn--ghost:hover {
+  border-color: var(--color-fg-muted);
+  background: var(--color-surface);
+}
+
+/* ---------- Chips & tags ---------- */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-1) var(--space-3);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-fg-soft);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+}
+
+.tag {
+  align-self: flex-start;
+  padding: 0.125rem var(--space-2);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-fg-muted);
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-sm);
+}
+
+/* ---------- Project card ---------- */
+.project-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  transition:
+    border-color var(--duration-base) var(--ease-out),
+    transform var(--duration-base) var(--ease-out);
+}
+
+.project-card img {
+  width: 100%;
+  aspect-ratio: 556 / 284;
+  object-fit: cover;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.project-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: var(--space-2);
+  padding: var(--space-6);
+}
+
+.project-card__title {
+  font-size: var(--text-lg);
+  font-weight: 600;
+}
+
+.project-card p {
+  flex: 1;
+  font-size: var(--text-sm);
+  color: var(--color-fg-muted);
+}
+
+.project-card__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin-top: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--color-accent);
+}
+
+/* Whole card is clickable via the heading link (single tab stop). */
+.project-card--link .project-card__title a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-lg);
+}
+
+.project-card--link:hover {
+  border-color: var(--color-accent);
+  transform: translateY(-3px);
+}
+
+.project-card--link:has(a:focus-visible) {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+.project-card--link a:focus-visible {
+  outline: none;
+}
+
+.project-card--link .icon--arrow {
+  transition: transform var(--duration-base) var(--ease-out);
+}
+
+.project-card--link:hover .icon--arrow {
+  transform: translate(2px, -2px);
+}
+
+/* ---------- Service card ---------- */
+.service-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-8);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.service-card .icon {
+  margin-bottom: var(--space-2);
+  color: var(--color-accent);
+}
+
+.service-card h3 {
+  font-size: var(--text-lg);
+  font-weight: 600;
+}
+
+.service-card p {
+  font-size: var(--text-sm);
+  color: var(--color-fg-muted);
+}
+
+/* ---------- Contact link ---------- */
+.contact-link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: 3.5rem;
+  padding: var(--space-4) var(--space-6);
+  font-weight: 500;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  transition:
+    border-color var(--duration-fast) var(--ease-out),
+    background-color var(--duration-fast) var(--ease-out);
+}
+
+.contact-link__handle {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 400;
+  color: var(--color-fg-muted);
+}
+
+.contact-link__arrow {
+  margin-left: auto;
+  color: var(--color-fg-muted);
+  transition: transform var(--duration-fast) var(--ease-out), color var(--duration-fast) var(--ease-out);
+}
+
+.contact-link:hover {
+  border-color: var(--color-accent);
+  background: var(--color-surface-hover);
+}
+
+.contact-link:hover .contact-link__arrow {
+  color: var(--color-accent);
+  transform: translate(2px, -2px);
+}
